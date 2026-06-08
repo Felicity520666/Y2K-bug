@@ -410,7 +410,7 @@ nav a {
 }
 
 .archive-section,
-.timeline-section {
+.resources-section {
   padding: 110px 5vw;
 }
 
@@ -428,7 +428,7 @@ nav a {
 }
 
 .section-heading h2,
-.timeline-title h2 {
+.resources-title h2 {
   margin: 0;
   font-size: clamp(54px, 7vw, 104px);
   line-height: 0.92;
@@ -555,7 +555,7 @@ nav a {
   text-transform: inherit;
 }
 
-.timeline-section {
+.resources-section {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
   gap: 8vw;
@@ -563,60 +563,72 @@ nav a {
   background: var(--ink);
 }
 
-.timeline-title {
+.resources-title {
   align-self: start;
   position: sticky;
   top: 30px;
 }
 
-.timeline-title .eyebrow {
+.resources-title .eyebrow {
   color: var(--acid);
 }
 
-.timeline {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: events;
-}
-
-.timeline li {
-  min-height: 180px;
-  padding: 24px 0 32px 70px;
-  position: relative;
-  border-top: 1px solid rgba(255, 255, 255, 0.28);
-  counter-increment: events;
-}
-
-.timeline li::before {
-  content: "0" counter(events);
-  position: absolute;
-  left: 0;
-  top: 26px;
-  color: var(--acid);
-  font-family: "DM Mono", monospace;
-  font-size: 12px;
-}
-
-.timeline time {
-  display: block;
-  margin-bottom: 24px;
-  color: var(--cyan);
-  font-family: "DM Mono", monospace;
-  font-size: 11px;
-  text-transform: uppercase;
-}
-
-.timeline strong {
-  display: block;
-  font-size: 30px;
-  text-transform: uppercase;
-}
-
-.timeline p {
-  max-width: 520px;
+.resources-title p:last-child {
+  max-width: 430px;
   color: #b9bfbc;
-  line-height: 1.5;
+  line-height: 1.55;
+}
+
+.resource-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.resource-list a {
+  min-height: 145px;
+  padding: 26px 0;
+  display: grid;
+  grid-template-columns: 44px 1fr 24px;
+  gap: 24px;
+  align-items: start;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  text-decoration: none;
+}
+
+.resource-list a:hover {
+  color: var(--acid);
+}
+
+.resource-number,
+.resource-list small {
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.resource-number {
+  padding-top: 5px;
+  color: var(--cyan);
+}
+
+.resource-list strong {
+  display: block;
+  max-width: 600px;
+  margin-bottom: 16px;
+  font-size: clamp(22px, 2.5vw, 34px);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.resource-list small {
+  display: block;
+  color: #b9bfbc;
+  line-height: 1.6;
+}
+
+.resource-arrow {
+  color: var(--acid);
+  font-size: 22px;
 }
 
 footer {
@@ -704,7 +716,7 @@ footer {
   }
 
   .archive-section,
-  .timeline-section {
+  .resources-section {
     padding: 74px 20px;
   }
 
@@ -726,13 +738,15 @@ footer {
     min-height: 260px;
   }
 
-  .timeline-title {
+  .resources-title {
     margin-bottom: 45px;
     position: static;
   }
 
-  .timeline li {
-    min-height: auto;
+  .resource-list a {
+    min-height: 120px;
+    grid-template-columns: 28px 1fr 18px;
+    gap: 12px;
   }
 
   footer {

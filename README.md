@@ -2,7 +2,7 @@
 
 An educational history-summative website about the Year 2000 computer problem,
 with a playable audio overview, flip-card facts, a script-review checklist, and
-a short historical timeline.
+a collection of research resources.
 
 ## Run it
 
