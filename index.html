@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An educational history archive about the Year 2000 computer problem."
+    />
+    <title>The Y2K Bug Archive — History Summative</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#broadcast" aria-label="The Y2K Bug Archive home">
+        <span class="brand-mark">Y2K</span>
+        <span>The Y2K Bug Archive</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#broadcast">Audio overview</a>
+        <a href="#archive">Flashcards</a>
+        <a href="#timeline">Timeline</a>
+      </nav>
+      <span class="air-status"><i></i> Archive online</span>
+    </header>
+
+    <main>
+      <section class="hero" id="broadcast">
+        <img
+          class="hero-image"
+          src="assets/y2k-operations-room.avif"
+          alt="A late-1999 computer operations room filled with glowing CRT monitors"
+        />
+        <div class="image-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="live-label"><span></span>The Past Warned the Future: The Story of Y2K</div>
+          <h1>The Y2K<br />Bug</h1>
+          <p>
+            An educational archive about the computer-date problem, the work
+            done to prepare for it, and what happened when the year changed.
+          </p>
+        </div>
+
+        <div class="player" aria-label="Audio overview player">
+          <button class="play-button" id="playButton" type="button" aria-label="Play audio overview">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14l11-7z"></path>
+            </svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 5h4v14H6zm8 0h4v14h-4z"></path>
+            </svg>
+          </button>
+          <div class="track">
+            <div class="track-meta">
+              <span id="trackTitle">Audio overview: The Two-Digit Problem</span>
+              <span id="timeDisplay">00:00 / 02:15</span>
+            </div>
+            <div
+              class="progress"
+              id="progress"
+              role="slider"
+              tabindex="0"
+              aria-label="Broadcast progress"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <span id="progressFill"></span>
+            </div>
+          </div>
+          <button class="script-button" id="checkScriptButton" type="button" title="Review audio script">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 7h8M8 11h8M8 15h5M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"></path>
+            </svg>
+            <span>Check notes</span>
+          </button>
+          <label class="upload-button" title="Load your own recording">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 16V4m0 0L7 9m5-5 5 5M5 14v5h14v-5"></path>
+            </svg>
+            <span>Load recording</span>
+            <input id="audioUpload" type="file" accept="audio/*" />
+          </label>
+          <audio id="audioPlayer"></audio>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Audio overview details">
+        <span>Topic: Y2K computer problem</span>
+        <span>••••••••••••••••</span>
+        <span>Duration 02:15</span>
+        <span>••••••••••••••••</span>
+        <span>Source notes included</span>
+      </section>
+
+      <section class="archive-section" id="archive">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Field notes / 01–06</p>
+            <h2>The Y2K file</h2>
+          </div>
+          <p class="section-intro">
+            Tap each archive card to review the causes, response, and outcome
+            of the Year 2000 computer problem.
+          </p>
+        </div>
+
+        <div class="card-grid" id="cardGrid"></div>
+        <div class="card-controls">
+          <span id="cardCounter">0 of 6 cards opened</span>
+          <button id="resetCards" type="button">Reset cards</button>
+        </div>
+      </section>
+
+      <section class="timeline-section" id="timeline">
+        <div class="timeline-title">
+          <p class="eyebrow">The timeline</p>
+          <h2>From shortcut<br />to deadline.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time>1960s–80s</time>
+            <strong>Save every byte</strong>
+            <p>Programmers store years with two digits to conserve costly computer memory.</p>
+          </li>
+          <li>
+            <time>1993</time>
+            <strong>The warning spreads</strong>
+            <p>Public discussion and technical warnings about the problem become widespread.</p>
+          </li>
+          <li>
+            <time>1998–99</time>
+            <strong>The global repair</strong>
+            <p>Governments and businesses spend hundreds of billions checking systems.</p>
+          </li>
+          <li>
+            <time>Jan 1, 2000</time>
+            <strong>The year changes</strong>
+            <p>Minor glitches appear, but essential infrastructure keeps running.</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <dialog class="script-dialog" id="scriptDialog" aria-labelledby="scriptDialogTitle">
+      <div class="script-dialog-header">
+        <div>
+          <p class="eyebrow">Audio overview / Research notes</p>
+          <h2 id="scriptDialogTitle">Check audio script</h2>
+        </div>
+        <button class="dialog-close" id="closeScriptButton" type="button" aria-label="Close script">×</button>
+      </div>
+      <div class="script-summary">
+        <span id="scriptWordCount">0 words</span>
+        <span id="scriptReadTime">0 minute read</span>
+        <strong id="scriptReviewCount">0 / 10 checked</strong>
+      </div>
+      <ol class="script-lines" id="scriptLines"></ol>
+      <div class="script-dialog-footer">
+        <button id="resetScriptReview" type="button">Clear checks</button>
+        <button id="finishScriptReview" type="button">Finish review</button>
+      </div>
+    </dialog>
+
+    <footer>
+      <span>The Y2K Bug Archive</span>
+      <span>Educational history summative · 2000/01/01</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
